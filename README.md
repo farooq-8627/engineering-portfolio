@@ -2,6 +2,22 @@
 
 Public, sanitized deep dives into production systems I have built and operated. Most source code lives in private repositories because of client work, security boundaries and commercial reasons. This repository explains the architecture, decisions, trade-offs and failure handling, with references to the private files and small sanitized snippets where useful.
 
+**Start here:** [SaaS Studio](docs/case-studies/saas-studio.md) for application architecture and reliability, [OpenCode Cloud](docs/case-studies/opencode-cloud.md) for Cloudflare infrastructure, [Agentiny / Hermes](docs/case-studies/agentiny-hermes.md) for agent orchestration.
+
+## What this repository shows
+
+| Skill area | Evidence |
+| --- | --- |
+| Multi-tenant SaaS architecture | [SaaS Studio](docs/case-studies/saas-studio.md): layers, tenant-bound repositories, RBAC, audit, rate limits, feature flags |
+| AI runtime and metering | [SaaS Studio](docs/case-studies/saas-studio.md): one budget choke point, tool policy, durable approvals, resumable checkpoints, evals |
+| Background jobs and reliability | [SaaS Studio](docs/case-studies/saas-studio.md): Queues, Cron, Durable Objects, idempotency, retries, DLQ as a row |
+| Cloud infrastructure and secret boundaries | [OpenCode Cloud](docs/case-studies/opencode-cloud.md): Workers, Containers, Durable Objects, R2, Litestream, outbound token injection |
+| Agent orchestration and automation | [Agentiny / Hermes](docs/case-studies/agentiny-hermes.md): shared skills, thin workers, Postgres pipeline, n8n workflows, deterministic send gates |
+| Realtime product and operations UI | [SAC Developers](docs/case-studies/sac-property.md): Convex realtime, interactive SVG plot map, admin CRM, inline editing |
+| Bilingual CMS and performance | [Itqan Al Amal](docs/case-studies/itqan-al-amal.md): Payload CMS, Arabic / English RTL, translation guards, static locale routes |
+| Booking, dispatch and operations | [Hyderabad City Drivers](docs/case-studies/hyderabad-city-drivers.md): map picker, fare estimate, driver assignment, status lifecycle, SMS alerts |
+| Testing and CI gates | [SaaS Studio](docs/case-studies/saas-studio.md): Playwright, Vitest, axe, architecture tests, security probes, gitleaks, evals |
+
 ## Case studies
 
 | Project | What it is | Core stack | Deep dive |
